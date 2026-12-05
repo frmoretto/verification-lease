@@ -1,0 +1,46 @@
+{
+  "title": "Verification Lease: renewing an AI agent's authority only with fresh proof of correct work",
+  "description": "<p>This note proposes that a capability of an AI agent that depends on a hosted model withhold its consequential actions when no fresh, independently checked record shows that it still passes a declared set of checks. Without a current record the capability is UNVERIFIED; when a completed check fails, it is FAILED. Both are assurance states, not diagnoses. The capability holds its authority as a lease that only a passing check renews: the lease lapses on missing or contradicted evidence of correct work, not on missing proof of life. A heartbeat cannot renew a Verification Lease.</p><p>Technical note, version 1.2. The PDF and the Markdown source carry the same text.</p>",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "version": "1.2",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Marinoni Moretto, Francesco",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0004-0096-4712"
+    }
+  ],
+  "keywords": [
+    "AI agents",
+    "agent safety",
+    "verification",
+    "lease",
+    "fail-safe",
+    "model drift",
+    "TRAIL",
+    "agentproto",
+    "AI governance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24856444",
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "10.5281/zenodo.24857110",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://datatracker.ietf.org/doc/draft-nassar-agentproto-trail/",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

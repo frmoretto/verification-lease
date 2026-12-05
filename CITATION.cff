@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite this note, please cite it as below."
+type: report
+title: "Verification Lease: renewing an AI agent's authority only with fresh proof of correct work"
+version: "1.2"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+authors:
+  - family-names: "Marinoni Moretto"
+    given-names: "Francesco"
+    affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0004-0096-4712"
+keywords:
+  - AI agents
+  - agent safety
+  - verification
+  - lease
+  - fail-safe
+  - model drift
