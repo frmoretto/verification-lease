@@ -26,7 +26,7 @@ Corrections and pointers to earlier work are welcome as issues on this repositor
 
 ## Cite as
 
-Marinoni Moretto, Francesco (2026). *Verification Lease: renewing an AI agent's authority only with fresh proof of correct work.* Technical note, version 1.2. Zenodo. DOI to be assigned on deposit.
+Marinoni Moretto, Francesco (2026). *Verification Lease: renewing an AI agent's authority only with fresh proof of correct work.* Technical note, version 1.2. Zenodo. [doi:10.5281/zenodo.24861450](https://doi.org/10.5281/zenodo.24861450).
 
 ## Licence
 
