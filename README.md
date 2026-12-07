@@ -4,16 +4,16 @@
 
 Francesco Marinoni Moretto, independent researcher, Milan. ORCID [0009-0004-0096-4712](https://orcid.org/0009-0004-0096-4712)
 
-Technical note, version 1.2 (5 December 2026).
+Technical note, version 1.3 (7 December 2026).
 
 This note proposes that a capability of an AI agent that depends on a hosted model withhold its consequential actions when no fresh, independently checked record shows that it still passes a declared set of checks. Without a current record the capability is UNVERIFIED; when a completed check fails, it is FAILED. Both are assurance states, not diagnoses. The capability holds its authority as a lease that only a passing check renews: the lease lapses on missing or contradicted evidence of correct work, not on missing proof of life. A heartbeat cannot renew a Verification Lease.
 
 ## Files
 
 - [`verification-lease.md`](verification-lease.md): the note in Markdown, the source to read changes between versions.
-- [`verification-lease-v1.2.pdf`](verification-lease-v1.2.pdf): the same text as a PDF.
+- [`verification-lease-v1.3.pdf`](verification-lease-v1.3.pdf): the same text as a PDF.
 
-Earlier drafts (v1.0, v1.1) are in the commit history.
+Version 1.2 is deposited at [doi:10.5281/zenodo.24861450](https://doi.org/10.5281/zenodo.24861450); earlier drafts (v1.0, v1.1) and version 1.2 are in the commit history.
 
 ## Related work by the author
 
@@ -26,7 +26,7 @@ Corrections and pointers to earlier work are welcome as issues on this repositor
 
 ## Cite as
 
-Marinoni Moretto, Francesco (2026). *Verification Lease: renewing an AI agent's authority only with fresh proof of correct work.* Technical note, version 1.2. Zenodo. [doi:10.5281/zenodo.24861450](https://doi.org/10.5281/zenodo.24861450).
+Marinoni Moretto, Francesco (2026). *Verification Lease: renewing an AI agent's authority only with fresh proof of correct work.* Technical note, version 1.3. Zenodo. DOI to be assigned on deposit. Version 1.2: [doi:10.5281/zenodo.24861450](https://doi.org/10.5281/zenodo.24861450).
 
 ## Licence
 
